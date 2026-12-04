@@ -1,9 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "vaksin",
-  "huruf_pertama": "v",
-  "huruf_kedua": "a",
-  "bahasa": "Indonesia",
-  "sumber_rujukan": "KBBI Daring",
-  "status_definisi": "menunggu-verifikasi-entri"
-}
+{"kata":"vaksin","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}

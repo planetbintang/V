@@ -1,9 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "variasi",
-  "huruf_pertama": "v",
-  "huruf_kedua": "a",
-  "bahasa": "Indonesia",
-  "status_definisi": "menunggu-verifikasi-kamus",
-  "sumber_rujukan": "perlu-validasi-sumber"
-}
+{"kata":"variasi","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
